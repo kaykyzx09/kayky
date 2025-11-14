@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Farmácia Online</title>
+  <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+  <header>
+    <img src="imagens/logo.png" class="logo">
+    <h1>Contato</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <form id="formContato">
+      <label>Nome:</label>
+      <input type="text" id="nome" required>
+      <label>Email:</label>
+      <input type="email" id="email" required>
+      <label>Mensagem:</label>
+      <textarea id="mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Farmácia Online</p>
+  </footer>
+
+  <script src="js/contato.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Loja de Medicamentos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Loja de Medicamentos</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Entre em Contato Conosco</h2>
+        
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+            
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+        
+        <p id="msgSucesso" style="display:none; color: green;">Mensagem enviada com sucesso! Entraremos em contato em breve.</p>
+        <p id="msgErro" style="display:none; color: red;">Erro ao enviar a mensagem. Por favor, tente novamente mais tarde.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Loja de Medicamentos. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="contato.js"></script>
+</body>
+</html>
